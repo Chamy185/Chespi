@@ -1,0 +1,976 @@
+====================================================================================================
+FILE: TELE U2 MATERIAL DE LECTURA Y CONSULTA.pptx
+SLIDES: 69
+--- slide 1 ---
+UNIDAD 2
+MEDIOS DE TRANSMISIÓN Y SUS
+CARACTERÍSTICAS
+--- slide 2 ---
+TEMAS
+RANSMISION EN LÍNEAS
+SENTIDOS DE TRANSMISION: SPX,HDX, FDX
+MODOS DE TRANSMISIÓN: SERIE, PARALELO
+TRANSMISIÓTN ASÍNCONA
+TRANSMISION SÍNCRONA
+TRANSMISION ISÓCRONA
+MEDIOS GUIADOS
+PAR TRENZADO
+COAXIAL
+FIBRA ÓPTICA
+MEDIOS NO GUIADOS
+SATELITES
+ESTACIONES TERRENAS
+IFRARROJO
+PERTURBACIONES
+RUIDO
+DISTORSION
+ATENUACION
+METODOS DE DETTECCIÓN DE ERORES
+VRC
+LRC
+CRC
+MÉTODOS DE CORRECCION DE ERRORES
+ARQ
+GO BACK TWO
+VARIANTE RETROCEDA «N»
+RECHAZO SELECTIVO
+CÓDIGO HAMMING
+DISTANCIA HAMMING
+INTERFACES
+RS-232C
+RS-449
+X.21
+X.22
+--- slide 3 ---
+Transmisión en líneas
+SENTIDOS DE TRANSMISIÓN
+Todos los dispositivos de comunicación utilizan un orden para transmitir. Los sentidos son:
+SIMPLEX  Transmitir datos en una sola dirección.
+HALF DUPLEX Se realiza la transmisión en los dos sentidos, pero solo uno a la vez, también conocida como transmisión alternada.
+FULL DUPLEX Permite transmitir simultáneamente en ambas direcciones.
+--- slide 4 ---
+MODOS DE TRANSMISIÓN
+TRANSMISIÓN EN MODO SERIE Es aquella en que la transmisión se realiza a través de un único canal de enlace. La transmisión es secuencial. RS-232 ("Recomended Standard-232") La sigla COM ("COMmunications")
+TRANSMISIÓN EN MODO PARALELO Es aquella en que los «n» bits que componen cada byte o carácter se envían simultáneamente, por líneas separadas o por diferentes frecuencias sobre la misma línea.
+--- slide 5 ---
+TRANSMISIÓN ASÍNCRONA
+En este procedimiento, cada caracter a ser transmitido es delimitado por un bit denominado de cabecera o de arranque y uno denominado de terminación o parada (start-stop).
+El bit de arranque, tiene dos funciones, de sincronización de reloj del transmisor y del receptor, y el inicio del dato. Tiene un valor lógico de cero.
+El bit de paro, se utiliza para separar un caracter del siguiente. Además este bit tiene una duración de 1.5 0 2 veces el tiempo de un bit de dato. Tiene un valor lógico de uno.
+--- slide 6 ---
+TRANSMISIÓN ASÍNCRONA Cont.
+Es utilizada en transmisiones a una velocidad
+Se emplea en transmisiones del tipo?
+La estructura del formato asíncrono es:?
+Características, ventajas, desventajas.
+En caso de errores se pierde siempre una cantidad pequeña de caracteres, pues éstos se sincronizan y se transmiten de uno en uno.
+Bajo rendimiento de transmisión, dada la proporción de bits útiles y de bits de sincronismo, que hay que transmitir por cada carácter.
+Es un procedimiento que permite el uso de equipamiento más económico y de tecnología menos sofisticada.
+Se adecua más fácilmente en aplicaciones, donde el flujo transmitido es más irregular.
+Son especialmente aptos, cuando no se necesitan lograr altas velocidades.
+--- slide 7 ---
+TRANSMISIÓN SÍNCRONA
+Los sistemas síncronos sincronizan sus relojes antes de que comience una transmisión. Ambos extremos del sistema síncrono realizan un ciclo de negociación donde se realiza un intercambio de parámetros y de información. Una vez establecida la conexión, el transmisor envía la señal y el receptor recibe y envía de vuelta un mensaje de lo que se transmitió.
+--- slide 8 ---
+TRANSMISIÓN SÍNCRONA cont.
+Se utiliza para transmisiones a  alta velocidad, y en sentidos HDX y FDX.
+Los bloques a ser transmitidos tienen un tamaño de 128 a 1,024 bytes.
+Cuando se transmiten bloques de 1,024 bytes y se usan no más de 10 bytes de cabecera y terminación, el rendimiento de transmisión supera el 99 %.
+La estructura del formato síncrono es:
+Características:
+Posee un alto rendimiento en la transmisión
+Son aptos para transmisiones de altas velocidades (iguales o mayores a 1,200 baudios de velocidad de modulación)
+El flujo de datos es más regular.
+DESVENTAJA
+Los equipamientos son de tecnología más completa y de costos más altos
+Transmisión Isócrona
+--- slide 9 ---
+2.1 Medios guiados
+2.1.1. Cable Par Trenzado  **
+El medio de transmisión más antiguo y todavía el más ampliamente utilizado, es el par trenzado. Este consiste en dos alambres de cobre aislados, en general del 1mm de espesor. Los alambres se entrelazan de forma helicoidal, como en una molécula de ADN.
+La forma trenzada de cable se utiliza para reducir la interferencia eléctrica con respecto a los pares cercanos que se encuentran a su   alrededor. (Dos cables paralelos constituyen una antena simple, en tanto que un para trenzado no.)
+--- slide 10 ---
+Tipos
+-Unshielded twisted pair (UTP) o «par trenzado sin blindaje»: son cables de pares trenzados sin blindar que se utilizan para diferentes tecnologías de redes locales. Son de bajo costo y de fácil uso, pero producen más errores que otros tipos de cable y tienen limitaciones para trabajar a grandes distancias sin regeneración de la señal, su impedancia es de 100 ohmios.
+-Shielded twisted pair (STP) o «par trenzado blindado»: se trata de cables de cobre aislados dentro de una cubierta protectora, con un número específico de trenzas por pie. STP se refiere a la cantidad de aislamiento alrededor de un conjunto de cables y, por lo tanto, a su inmunidad al ruido.
+Se utiliza en redes de ordenadores como Ethernet o Token Ring. Es más caro que la versión sin blindaje y su impedancia es de 150 ohmios.
+Foiled twisted pair (FTP) o «par trenzado con blindaje global»: son cables de pares que poseen una pantalla conductora global en forma trenzada. Mejora la protección frente a interferencias y su impedancia es de 120 ohmios
+.
+Screened fully shielded twisted pair (FSTP): es un tipo especial de cable que utiliza múltiples versiones de protección metálica, estos son blindados y apantallados mezcla entre FTP Y STP.
+AWG 22
+*Nodos por pie?
+Segmentos por categoría
+Capacitancia, resistencia, impedancia, AB, velocidad de transmisión, modulación
+--- slide 11 ---
+CATEGORIAS
+--- slide 12 ---
+Ventajas:
+Bajo costo en su contratación.
+En el cable par trenzado de cuatro pares, normalmente solo se utilizan dos pares de conductores, aunque no se pueden hacer las dos cosas a la vez, teniendo una trasmisión half-dúplex. Si se utilizan los cuatro pares de conductores la transmisión es full-dúplex.
+Desventajas:
+Altas tasas de error a altas velocidades.
+--- slide 13 ---
+Normas  EIA / TIA
+--- slide 15 ---
+2.1.2. Cable Coaxial   **
+El cable coaxial da mayor protección contra interferencias que el par trenzado. En lugar de trenzar cables para limitarla, el cable coaxial consiste en un alambre rodeado de un blindaje de metal más grueso.
+El blindaje del cable coaxial es un cilindro metálico flexible alrededor del alambre interior que forma una barrera contra la radiación electromagnética entrante que causaría interferencia y evita que las señales del alambre interior irradien energía electromagnética que podría afectar a otros alambres. Ya que rodea de manera uniforme el alambre central, el blindaje del cable coaxial es muy efectivo. El cable puede colocarse en paralelo con otros cables o doblarse en las esquinas. El blindaje siempre se queda en su lugar.
+--- slide 16 ---
+El cable coaxial es un medio de transmisión relativamente reciente y muy conocido ya que es el mas usado en los sistemas CATV. Es un medio versátil ya que tiene más ancho de banda (500 Mhz) y es inmune al ruido. En CATV permite cientos de canales, en telefonía alrededor de 10,000 llamadas de voz simultáneamente, y en redes de área local tiende a desaparecer.
+Tiene como característica de transmisión que cuando es análoga, necesita amplificadores, cuando la transmisión es digital necesita repetidores.
+La transmisión del cable coaxial cubre cientos  de metros y transporta decenas de Mbps.
+--- slide 17 ---
+TIPOS DE CABLE COAXIAL
+Fundamentalmente, existen dos categorías de cable coaxial:
+Para transmisión en Banda Ancha
+Impedancia de75 ohms
+Utilizado en transmisión de señales de CATV
+Mayor inmunidad al ruido
+Transmite el 100% de su carga
+Utiliza FDM
+Transmite señales de voz, datos y video simultáneamente y tiempo real
+Para transmisión en Banda Base
+Impedancia de 50 ohms
+Utilizado en LAN´s.
+Poca inmunidad al ruido
+Solo transmite HDX
+Transporta el 40% de su carga
+No existe modulación
+Dentro de ésta categoría, se emplean dos tipos de cable
+«Grueso o Thick» y «Delgado o Thin».
+Todos ellos utilizan conectores del tipo BNC (British National Connector)
+--- slide 19 ---
+La característica principal de la familia RG-58 es el núcleo central de cobre. Tipos:
+RG-58/U: núcleo de cobre sólido.
+RG-58 A/U: núcleo de hilos trenzados.
+RG-59: transmisión en banda ancha (TV).
+RG-6: mayor diámetro que el RG-59 y considerado para frecuencias más altas que este, pero también utilizado para transmisiones de banda ancha.
+RG-62: redes ARCnet.
+--- slide 20 ---
+VENTAJAS:• Son diseñados principalmente para las comunicaciones de datos, pero pueden acomodar aplicaciones de voz pero no en tiempo real.• Tiene un bajo costo y es simple de instalar y bifurcar• Banda ancha con una capacidad de 10 Mb/seg.• Tiene un alcance de 1-10kms
+DESVENTAJAS:• Transmite una señal simple en HDX• No hay modulación de frecuencias• Este es un medio pasivo donde la energía es provista por las estaciones del usuario.• Hace uso de contactos especiales para la conexión física.• Se usa una topología de bus, árbol y raramente es en anillo.• Orece poca inmunidad a los ruidos, puede mejorarse con filtros.• El ancho de banda puede trasportar solamente un 40 % de el total de su carga para permanecer estable.
+--- slide 21 ---
+2.1.3. Fibra Óptica   **
+La fibra óptica es un medio de transmisión, empleado habitualmente en redes de datos, consistente en un hilo muy fino de material transparente, vidrio o materiales plásticos, por el que se envían pulsos de luz que representan los datos a transmitir.
+El haz de luz queda completamente confinado y se propaga por el interior de la fibra con un ángulo de reflexión por encima del ángulo límite de reflexión total, en función de la ley de Snell.
+La fuente de luz puede provenir de un diodo láser o un led.
+Las fibras se utilizan ampliamente en telecomunicaciones, ya que permiten enviar gran cantidad de datos a una gran distancia, con velocidades similares a las de radio y superiores a las de cable convencional. Son el medio de transmisión por excelencia, al ser inmune a las interferencias electromagnéticas.
+--- slide 22 ---
+ESPECTRO ELECTROMAGNÉTICO
+--- slide 23 ---
+REFLEXIÓN / REFRACCIÓN
+La refracción de la luz, por su parte, tiene que ver con el cambio de dirección que soporta una onda de luz al pasar de un medio de irradiación a otro con una consistencia óptica diferente.
+El cambio de dirección que sufre un rayo lumínico cuando choca contra la superficie de un objeto recibe el nombre de reflexión de la luz.  Tarea Ley de snell
+--- slide 24 ---
+Tipos
+Multimodo:
+Una fibra multimodo es aquella en la que los haces de luz pueden circular por más de un modo o camino. Esto supone que no llegan todos a la vez. Una fibra multimodo puede tener más de mil modos de propagación de luz. Las fibras multimodo se usan comúnmente en aplicaciones de corta distancia, menores a 2 km, es simple de diseñar y económico.
+El núcleo de una fibra multimodo tiene un índice de refracción superior, pero del mismo orden de magnitud, que el revestimiento.
+-Salto de Índice:
+-Índice gradual:
+TAREA: Tamaños del núcleo de los dos tipos
+Monomodo:
+Una fibra monomodo es una fibra óptica en la que sólo se propaga un modo de luz. Se logra reduciendo el diámetro del núcleo de la fibra hasta un tamaño (8,3 a 10 micrones) que sólo permite un modo de propagación. Su transmisión es paralela al eje de la fibra. A diferencia de las fibras multimodo, las fibras monomodo permiten alcanzar grandes distancias (hasta 400 km máximo, mediante un láser de alta intensidad) y transmitir elevadas tasas de información (decenas de Gbit/s).
+--- slide 26 ---
+Ventajas
+Gran ancho de banda
+Desventajas
+La alta fragilidad de las fibras.
+--- slide 27 ---
+2.2 Medios no guiados
+2.2.1 Satélite
+La comunicación mediante satélite tiene algunas propiedades que la hacen atractiva en algunas aplicaciones. Este tipo de comunicación puede imaginarse como si un enorme repetidor de microondas estuviese localizado en el cielo.
+Ésta construido por uno o más dispositivos receptor – transmisor, cada uno de los cuales escucha una parte del espectro, amplificando la señal de la entrada, y después la retransmite a otra frecuencia, para evitar los efectos de la interferencia  con las señales de entrada.
+El flujo dirigido hacia abajo puede ser muy amplio  y cubrir una parte significativa de la superficie de la tierra, o bien, puede ser estrecho y cubrir un área de cientos de kilómetros de diámetro.
+Tarea:satelites utilizados para TELOFONÍA CELULAR, WI FI
+--- slide 28 ---
+ANTECEDENTES
+El origen de las comunicaciones por satélites comienza en 1957con el SPUTNIK I.En 1965, se crea la primera Organización Internacional de Satélites: Intelsat.Noviembre 1983: inauguración del servicio de difusión directa de TV a antenas domésticas por United Satellite Communications. DIRECT BROADCAST SATELLITE (DBS) Servicio de radiodifusión por satélite de la señal de vídeo, audio y datos sobre una extensa zona predeterminada, permitiendo la recepción con terminales de pequeño diámetro (menor de un metro de diámetro).El sistema DBS utiliza el espectro de frecuencias de 10.7-11.7 GHz (Banda Ku). 5.1.
+DIRECT TO HOME (DTH) Son sistemas destinados a la distribución de señales audiovisuales y datos directamente al público desde satélites geoestacionarios. Con el inicio de la Tv Digital se da el inicio a los sistemas DTH digitale: Transporte MPEG-2 (Motion Picture Expert Group-2) y el estándar de transmisión DVB-S (Digital Video Broadcasting- Satellite).
+Se ha dado una convergencia entre terminales PC y Tv. DIGITAL SATELLITE RADIO DSR, es un sistema de radio recepción por satélite cuya antena es omnidireccional, es decir, en movimiento se puede capturar las señales del satélite.  Los receptores DSR están provistos de tres bandas, AM/FM y SAT.
+--- slide 29 ---
+Tipos:
+Orbita Baja Terrestre (LEO)
+Se encuentran a una altitud de 0 a 2000 km de altitud, su uso ya nos es muy frecuente.
+Orbita Media Terrestre (MEO)
+Se encuentran de 2000 a 35786 Km de altitud.
+Su principal uso es para sistemas de posicionamiento geográfico (GPS, GLONASS, Galileo), pero la red de satélites O3b ha anunciado su uso para acceso a Internet (a partir de 2013).
+LEO
+MEO
+GEO
+Orbita  Alta Terrestre Geocéntrica (GEO)
+Se encuentran por encima de los 35786 km. Desde tierra, el satélite  parece inmóvil en el cielo y, por tanto, es la órbita de mayor interés para los operadores de satélites artificiales de comunicación y de televisión debido a que  se puede apuntar una antena a una dirección fija y mantener un enlace permanente con el satélite, (Su periodo orbital es igual al periodo de rotación  de la Tierra). Debido a que su latitud siempre es igual a 0º, las localizaciones de los satélites sólo varían en su longitud.
+Existen aproximadamente 2.465 satélites artificiales orbitándola.
+--- slide 30 ---
+Ventajas :
+Los satélites pueden manejar distintos canales para distintas bandas de frecuencias.
+Tarea: BANDAS  DE FRECUENCIAS DE TRABAJO DE LOS SATELITES
+--- slide 31 ---
+2.2.2. Estaciones Terrenas
+Son estructuras montadas  con una o mas antenas,
+Para establecer enlaces entre ellas mismas a grandes distancias o servir de enlace terrestre con los satélites.
+Tienen forma de parábola y la particularidad de que las señales que inciden sobre su superficie se reflejan e inciden sobre el foco de la parábola, donde se encuentra el elemento receptor.
+Es importante que la antena esté correctamente orientada hacia el satélite, de forma que las señales lleguen paralelas al eje de la antena.
+La ganancia de la señal debe ser la máxima, para ello se  debe de fijar correctamente el punto de vista entre los elementos de enlace.
+Solo pueden establecer enlaces Punto-Punto en el caso de que los elementos sean dos estaciones terrenas.
+Su distancia máxima promedio es de 70 Km, para garantizar una comunicación optima.
+TELEFONÍA CELULAR, WI FI	**
+--- slide 32 ---
+Tipos:
+Foco Primario
+La superficie es un paraboloide de revolución. El Foco está centrado en el paraboloide. Tiene un rendimiento del 60%,  y tamaño aprox. de 1,5 m de diámetro.
+Offset
+Tiene un tamaño más reducido, y  muy buen rendimiento. La forma parabólica de la superficie reflectante hace que las señales, al reflejarse, se concentren en un punto situado por debajo del foco de parábola. se suelen utilizar en instalaciones individuales de recepción de señales de TV y datos vía satélite.
+CasseGrain
+Se caracteriza por llevar un segundo reflector cerca de su foco, el cual refleja la onda radiada desde el dispositivo radiante hacia el reflector en las antenas transmisoras, o refleja la onda recibida desde el reflector hacia el dispositivo detector en las antenas receptoras..
+--- slide 33 ---
+2.2.3 Infrarrojo
+Los controles remotos inalámbricos que usan los aparatos televisores y de estéreo se comunican mediante transmisión infrarroja.
+El infrarrojo  se limita a un área pequeña (por ejemplo una habitación), y generalmente requiere apuntar el transmisor al receptor. El hardware del infrarrojo es económico en comparación de otros mecanismos y no requiere de una antena.
+Las redes pueden usar la  tecnología infrarroja para la comunicación de datos. Por ejemplo, es posible equipar una habitación grande con una conexión infrarroja que permita acceso de red  a todas las computadoras de la habitación. Las computadoras pueden permanecer en contacto con la red aún si cambian de lugar en la habitación. Estas redes son muy convenientes para las pequeñas computadoras portátiles, ya que el infrarrojo ofrece las ventajas de la comunicación inalámbrica sin necesitar antenas, por lo tanto, puede interconstruirse todo el hardware de comunicación en una computadora portátil para que funcione con infrarrojo.				**
+--- slide 34 ---
+Modos
+Punto a Punto:
+Los patrones de radiación del emisor y del receptor deben de estar lo más cerca posible y que su alineación sea correcta. Como resultado, el modo punto-a-punto requiere una línea-de-visión entre las dos estaciones a comunicarse.
+Casi Difuso
+El tipo de emisión es radial; esto es, la emisión se produce en todas direcciones, al contrario que en el modo punto a punto. Para conseguir esto, lo que se hace es transmitir hacia distintas superficies reflectantes, las cuales redirigirán el haz de luz hacia la/s estación/es receptora/s.
+En la reflexión pasiva, la superficie reflectante simplemente refleja la señal, debido a las cualidades reflexivas del material.
+En la reflexión activa, por el contrario, el medio reflectante no sólo refleja la señal, sino que además la amplifica. En este caso, el medio reflectante se conoce como satélite. Destacar que, mientras la reflexión pasiva es más flexible y barata, requiere de una mayor potencia de emisión por parte de las estaciones, debido al hecho de no contar con etapa repetidora.
+--- slide 35 ---
+Modo Difuso
+Debe ser capaz de abarcar, mediante múltiples reflexiones, todo el recinto en el cual se encuentran las estaciones. Obviamente, esto requiere una potencia de emisión mayor que los dos modos anteriores, puesto que el número de rebotes incide directamente en el camino recorrido por la señal y las pérdidas aumentan.
+EQUIPO PARA EXPONER WIFI 2.4  5.0 6.0 Y 7.0 GHZ.
+Punto a Punto
+Casi Difuso
+Difuso
+**
+--- slide 36 ---
+2.3  PERTURBACIONES
+2.3.1. RUIDO
+Considerando que el ruido puede provocar errores en la comunicación de datos, se puede definir al ruido como "señales eléctricas indeseables que se introducen el equipo o las perturbaciones naturales y degradan el rendimiento de una línea de comunicaciones".
+Los ruidos son importantes en la comunicaciones de datos porque ellos son causa de errores de transmisión.
+Ninguna señal eléctrica se produce sin ruido, pero el factor verdaderamente importante es mantener la relación señal/ruido (S/N) lo más alta posible, es decir, que la señal se mantenga siempre por encima de los ruidos que la acompañan.
+Si no se consigue esto y el ruido es lo suficientemente alto se pueden corromper los bits transmitidos, haciendo que los unos binarios puedan parecer ceros, o al contrario, destruyendo con ello el mensaje original.
+--- slide 37 ---
+Ruido aleatorio, blanco o gaussiano.
+Es debido a la agitación térmica de los electrones en la línea de transmisión, o a la inducción de líneas eléctricas adyacentes. Se considera inevitable, pero por lo general no es un problema a menos que su nivel sea muy elevado.
+Ejemplos de este tipo de ruido los tenemos en el ceceo de fondo o estática conocido en radios y teléfonos.
+Este ruido se extiende al azar sobre el espectro de frecuencias.
+Tarea: tipos de ruidos
+Ruido de impulso
+Es el principal causante de errores en la comunicación de datos. Es identificado como un "click" durante las comunicaciones de voz. Este ruido provoca un error de ráfaga en donde dependiendo de la tasa de transferencia de información y la duración del impulso puede cambiar desde 1 o 2 bits, hasta decenas o centenas de estos.
+Las principales fuentes de estos ruidos son cambios de voltajes en líneas adyacentes, falsos contactos y arcos eléctricos en los interruptores o relevadores en las oficinas telefónicas antiguas.
+Es la causa principal de los errores en la transmisión y se corrige con un buen aislamiento y el uso de equipo no defectuoso
+--- slide 38 ---
+2.3.2. Distorsión
+Junto con el ruido, la distorsión es otra fuente de errores en la transmisión de datos. Consiste en la alteración de la información transmitida debida a factores naturales del medio de transmisión usado.
+En un cable real, hecho con conductores imperfectos, las ondas sinusoidales de frecuencias diferentes viajan a velocidades ligeramente distintas, fenómeno que ocasiona un efecto llamado distorsión por retardo.
+Para ilustrarlo, supongamos que enviamos en pulso estrecho por una línea de transmisión
+Dicho pulso puede representarse como una suma de componentes sinusoidales  de distintas frecuencias, dichos componentes viajarán con velocidades algo diferentes y, por tanto, alcanzarán el otro extremo de la línea de transmisión en instantes diferentes; esto significa que las amplitudes máximas de los componentes no llegarán al mismo instante, por lo que el pulso que se reciba puede ser más largo o más ancho que el que ha transmitido. En televisión, esta distorsión por retardo puede ocasionar una pérdida de nitidez de las imágenes.
+.
+--- slide 39 ---
+TIPOS DE DISTORSIONES
+Por intermodulación: Ocurre cuando por lo menos dos señales de entrada (frecuencias) interactúan para formar una nueva señal de salida, con características no armónicas. Usualmente la distorsión por intermodulación es más desagradable de escuchar que la distorsión armónica.
+Por retardo: Debido a que la velocidad de propagación de la señal es diferente de acuerdo al medio de transmisión y a la frecuencia, las diversas componentes de frecuencia de una señal llegan al receptor en diferentes tiempos.
+Por atenuación: La atenuación de la señal aumenta con la frecuencia y como una señal está compuesta de una gama de frecuencias, se produce la distorsión de la señal
+--- slide 40 ---
+En cierta medida las variaciones de velocidad de propagación pueden compensarse utilizando unos circuitos denominados ecualizadores. Sin embargo, dado que la atenuación aumenta con la frecuencia, el ancho de banda que se puede transmitir tiene en la práctica un límite. El ancho de banda a transmitir se aumenta acortando la distancia entre repetidores.
+Los ecualizadores simplemente retardan más, aquellas frecuencias que lo fueron menos y viceversa, de manera que haya una demora constante a través del ancho de banda del canal de voz.
+Tarea: tipos de distorciones
+--- slide 41 ---
+2.3.3 Atenuación
+En telecomunicación, se denomina atenuación de una señal, sea esta acústica, eléctrica u óptica, a la pérdida de potencia sufrida por la misma al transitar por cualquier medio de transmisión.
+Así, si introducimos una señal eléctrica con una potencia P1 en un circuito pasivo, como puede ser un cable, esta sufrirá una atenuación y al final de dicho circuito obtendremos una potencia P2. La atenuación (α) será igual a la diferencia entre ambas potencias.
+--- slide 42 ---
+2.4 METODOS DE DETECCION DE ERRORES
+Error es una perturbación o alteración que origina que un mensaje recibido, no sea réplica idéntica del mensaje transmitido.
+Los errores serán consecuencia del ruido y la distorsión?.
+La detección y corrección de errores es un proceso que sucede durante la transmisión de archivos, ya que en una sesión puede ocurrir dos eventos:
+El dispositivo receptor puede detectar un error y solicitar su retransmisión.
+Puede utilizar técnicas variadas para la reconstrucción de la información 	de modo que no sea necesaria la retransmisión.
+--- slide 43 ---
+Metodologías de control de errores
+Ignorar errores.
+Verificación por bucle o eco.
+Detección de errores por retransmisión.
+Verificación de paridad vertical o simple.
+Verificación de paridad entrelazada.
+Verificación de paridad longitudinal.
+Verificación por división polinómica.
+--- slide 44 ---
+METODOS DE DETECCION DE ERRORES
+2.4.1. Verificación de  la Redundancia Vertical (VRC)
+Es un método simple, aplicable a nivel byte. Es evidente que el método no asegura que no hayan ocurrido errores, pero VRC disminuye la probabilidad de que el dato final sea erróneo.
+El  máximo valor binario representable es 7F (hex.) = 127 (decimal).
+Sí definimos un carácter igual por byte, podemos disponer de un bit para  control. Definiremos la “paridad” de un carácter de dos formas:
+Paridad  “Par”, cuando el número total de bits en “1” en byte es par.
+Paridad “Impar”, cuando el número total de bits en “1” es impar.
+Por lo tanto no incluye a los datos en estado cero para determinar la paridad.
+Este método corrige errores con una tasa de eficiencia del 50%.
+Procedimiento:
+--- slide 45 ---
+2.4.2 Verificación de la Redundancia Longitudinal (LRC)
+Si en lugar de considerar 8 bits como dato a transmitir en le momento de calcular la paridad, consideramos un conjunto de caracteres (bloque) con sus bits de VCR y sobre eso calculamos la paridad, estamos usando LRC
+Tomando el i – ésimo bit de cada byte y calculando a partir de ellos el bit de paridad resultante (según el criterio definido) obtendremos el i – ésimo bit del “BCC”, para i variando entre 1 y 8. cuando se usa LRC, se agrega un carácter al final del mensaje que contiene todos los bits de paridad calculados como se dijo anteriormente. Este byte adicional, se llama BCC (Block Check Character).
+--- slide 46 ---
+2.4.3  Verificación de Redundancia Cíclica (CRC)
+El método de verificación de la redundancia cíclica (CRC: Cyclic Redundancy Check) es otra técnica muy utilizada para la detección de errores. Trabaja a nivel mensaje, agregando varios caracteres de control al final, siendo lo más común 2 ó 4 bytes de control.
+Éste método permite la verificación de un error en todos los bits del mensaje, mediante un algoritmo matemático.
+--- slide 47 ---
+Verificación de Redundancia Cíclica
+SECUENCIA:
+Mensaje a transmitir: X³ + 1	     1001
+Polinomio generador: X³ + X¹ + 1		1011
+A partir del polinomio generador se obtiene el grado
+X³ + X¹ + 1	1011		grado 3
+Se añade al mensaje de acuerdo al grado del polinomio generador, tantos ceros como grado tenga el polinomio:
+Mensaje	1001000
+Dividir el mensaje generado entre el polinomio generador.
+Se añade al mensaje el residuo, el cual es el que se enviará.
+Al llegar al receptor se separan los bits de control del mensaje y nuevamente se calcula el crc.
+Si el residuo del transmisor es igual al del receptor, entonces la transmisión fue correcta, de lo contrario existe un error.
+--- slide 48 ---
+De acuerdo con las reglas algebraicas, la aritmética del polinomio se realiza con XOR o complemento a dos.
+Ejemplo:
+1. Mensaje a Transmitir: x3+x  1010
+2. Asignamos el Polinomio Generador: x3+x2+x0    1101
+3.Obtenemos el Grado del Polinomio: 3
+4.Añadimos al mensaje tantos O´s como grado tenga el Polinomio: 1010000
+5.Efectuamos la división:
+--- slide 49 ---
+Una vez obtenido el residuo se añade este ultimo al mensaje a enviar:	10100001
+Al llegar al receptor separa los bits de control y recalcula.
+Compara los residuos previamente obtenidos
+si son iguales, la transmisión es correcta.
+Sí son diferentes, se rechaza el dato y se pide una retransmisión.
+OR EX	001  Tx
+001  Rx
+000  ok
+Existen varios polinomios generadores.
+--- slide 50 ---
+2.5 Métodos de corrección de errores
+En la mayoría de los sistemas tele informáticos la corrección de los errores es un hecho casi imprescindible.
+Existen dos estrategias para la corrección de errores:
+Corrección hacia atrás
+Corrección de errores mediante técnicas especiales
+CORRECCIÓN HACIA ATRÁS  este método consiste en el uso de sistemas detectores de errores, en los cuales el equipo receptor que ha detectado el error, solicita una retransmisión al equipo transmisor.
+CORRECCION MEDIANTE TÉCNICAS ESPECIALES  este método es la manera más sencilla y menos costosa para reducir los errores y consiste en aplicar las siguientes técnicas.
+--- slide 51 ---
+Método de corrección automáticaaRq
+Cuando se hace uso de este método pare y espere, lo que ocurre es precisamente eso, las tramas se van intercambiando una a una.
+Cuando el receptor recibe una trama procede a validarla, si resulta que no contiene errores envía una señal de confirmación hacia el emisor,
+Esta señal se denomina ACK (acrónimo del término ingles acknowledge: confirmación).
+Por el contrario, si hay errores se envía hacia el emisor una señal de recepción errónea denominada NACK (por negative acknowledge).
+Mientras espera la recepción de ACK ó de NACK el emisor mantiene el mensaje enviado en un buffer,
+Cuando recibe NACK vuelve a enviar el contenido del buffer,
+Si por el contrario recibe un ACK copia en el buffer la trama ó bloque siguiente y procede a enviarla.
+--- slide 52 ---
+aRq  CONT.
+En muchos casos, y mientras espera la llegada de NACK ó ACK, el emisor arranca un temporizador.
+El temporizador se detendrá al llegar cualquiera de las señales de confirmación, si el temporizador llega a su término sin recibirlas pueden ocurrir dos cosas:
+la primera consiste en abortar el proceso de comunicación dado que no hay respuesta del receptor,
+la segunda en enviar nuevamente la trama sin confirmar y arrancar nuevamente el temporizador.
+Si esta situación se repite varias veces el sistema aborta la comunicación.
+--- slide 53 ---
+2.5.2  VARIANTE RETROCEDA DOS    «GO-BACK TWO»
+Aquí se envía una respuesta de reconocimiento por cada dos mensajes transmitidos; es decir, mientras se está enviando uno, se está reconociendo por la otra vía, esto con el consiguiente ahorro de tiempo. Utiliza modalidad HDX.
+VARIANTE RETROCEDA  «N»
+Previamente se conviene en un número “m” que dará el número de mensajes al cabo de los cuales se va a enviar respuesta ACK ó NACK.
+En caso de error en el mensaje x, se pide que se retransmita la secuencia a partir de x retrocediendo n = m - x.
+La variante se denomina “ventana fija” y también rechazo no selectivo pues se procede a enviar la trama defectuosa y todas las pendientes de confirmación. Es un método usado en protocolos orientados al bit.
+RECHAZO SELECTIVO
+se reenvía solamente la trama defectuosa ,se denomina también
+“ventana deslizante”.
+--- slide 54 ---
+CORRECCIÓN DE ERRORES HACIA ADELANTE
+Se basan en la idea de reconstruir la información deteriorada por los errores, obviamente la reconstrucción tiene lugar en el equipo receptor, para ello deben emplearse en los códigos un gran número de bits lo que disminuye la efectividad del código.
+Por lo tanto debemos hablar de codificación:
+--- slide 55 ---
+2.5.3. CÓDIGO HAMMING
+Éste es un código autocorrector que permite detectar y corregir errores mediante el empleo de bits de paridad con determinadas combinaciones.
+Consiste en calcular una serie de constantes (bits) los cuales se obtienen en función de los bits que conforman un carácter.
+En le se añaden “k” bits de paridad a un carácter  de “n” bits, formando un nuevo carácter de longitud  “n + k” bits.
+Todo bit cuyo número sea potencia de dos, es un bit de paridad y los demás se utilizan para datos.
+Para un carácter ASCII de s7 bits, se añaden 4 bits de paridad.
+Los bits 1, 2, 4, 8, 16, etc.  son de paridad.
+Los bits 3, 5, 6,7,9,10 y 11, etc.   son los bits de datos.
+El código Hamming puede utilizarse en caracteres de cualquier longitud.
+--- slide 56 ---
+Método:
+1.Se calculan las constantes (k1, k2, k3):
+2.Añadir estas constantes entre los bits del mensaje a transmitir:
+b4 b3 b2  k3 b1 k2 k1
+3.El receptor separa las constantes del mensaje y calcula nuevamente las constantes
+K1’        k2’       k3’
+4.Realiza la operación OR EXCLUSIVA con las constantes de emisor y receptor.
+k3     k2     k1
+k’3    k’2     k’1
+5.Compara
+si el resultado es = 0, no existieron errores.
+Sí el resultado diferente 0, existe error, el bit dañado está representado en número binario.
+--- slide 57 ---
+Ejemplo:
+Mensaje : 1     1    0   1
+b4  b3  b2 b1
+k1= b1      b2      b4=  1     0       1=0
+k2= b1     b3       b4=  1     1       1=1
+k3= b2     b3       b4=  0     1       1=0
+2.    b4  b3  b2  k3  b1  k2  k1
+1    1    0    0     1    1    0   -Tx
+1    1     0    0     0    1    0 –Rx (Mensaje con Error)
+k1´= 0     0     1=1
+k2´= 0     1     1=0
+K3´=0     1      1=0
+0 1 0
+0 0 1
+0 1 1--- Diferente de 0
+El bit dañado esta en la posición 3 (O11 EN BINARIO)
+1    1     0    0     0    1    0
+--- slide 58 ---
+Distancia Hamming
+Es una mezcla del código Hamming y el método VRC
+Mensaje Original; 1010101          Bits de Info: 7,6,5,3
+Mensaje Alterado: 1110101         Bits de paridad: 1,2,4
+6    5   4    3   2   1               Posiciones
+1     1   0    1   0  1
+Un codificador genera el alfabeto en la que los renglones son 3 (m=No Bits de paridad) , y en la que los unos se alternan de acuerdo al  valor del bit de paridad que representan(4,2,1) y que produce la siguiente tabla :
+M
+7
+6
+5
+4
+3
+2
+1
+1
+1
+1
+1
+1
+0
+0
+0
+2
+1
+1
+0
+0
+1
+1
+0
+3
+1
+0
+1
+0
+1
+0
+1
+--- slide 59 ---
+Luego utilizando el criterio de paridad en 1´s  se compara las combinaciones de las posiciones indicadas en la tabla ,en la cual si hubo alteración la suma de los  valores de las posiciones de los  bits de paridad que  son diferentes a la tabla darán  la posición del bit de información erróneo.
+6    5   4    3   2   1                Posiciones
+1     1   0    1   0  1
+7/6/5/4 No bits impar
+7/6/3/2 No bits impar              Error en bits de paridad 4 y 2 ----  4+2=6
+7/5/3/1 No bits par
+Error en el bit de Información 6
+1110101
+--- slide 60 ---
+INTERFACES
+Interfaz:
+En telecomunicaciones es el puerto a través del que se envían o reciben señales desde un sistema o subsistemas hacia otros.
+Características:
+Mecánicas, Eléctricas, Sincronización, Señalización.
+Interfaz RS – 232C o V.24
+Es un estándar que constituye la tercera revisión de antigua RS-232.
+Está orientada la comunicación punto a punto y síncrona asíncronamente.
+Segmento máximo de línea 15 mts.
+Permite comunicar DTE –DCE, DTE-DTE. DCE- DCE.
+Transmite en los tres sentidos de comunicación.
+Velocidad de transmisión de máximo 20Kbps.
+Niveles de voltaje de cero lógico (+15 v) y uno lógico (-15 v) actualmente, anterior »inv»
+Impedancia de 300 Ω.
+--- slide 61 ---
+-Las convenciones que se usan son las siguientes:
+RS232C  DB9
+--- slide 62 ---
+RS232C  DB25
+--- slide 63 ---
+Cables Cruzados RS232C
+--- slide 64 ---
+Cables Cruzados RS232C
+--- slide 65 ---
+RS-232C
+--- slide 66 ---
+RS449
+Características:
+Las  especificaciones mecánicas definen una combinación de dos conectores uno de 37 pines (DB37) y otro con 9 pines (DB9) obteniendo un conector de 46 pines.
+Esta interfaz tiene las especificaciones funcionales de su antecesor, solo que eliminó las funciones secundarias. El seguno conector (DB9) provee el segundo canal.
+El estándar del EIA RS-449 especifica las características funcionales y mecánicas de la interconexión entre el equipo terminal de datos (DTE) y el equipo de circuitos de datos (DCE).
+Los componentes estándar para el uso junto con el RS-449 son el RS422 para señales balanceadas, y el RS-423 para señales no balanceadas.
+El estándar especifica dos conectores «D» con 37 y 9 pines para los circuitos de datos primarios y secundarios.
+CARACTRÍSTICAS:
+Alcanza velocidades de 10Mbps.
+Segmentos de línea de 1,500 mts. (depende del medio)
+Puede ser utilizada por cables UTP, STP y Fibra óptica.
+Permite transmisiones síncronas.
+Ofrece un alta inmunidad al ruido.
+Es utilizada en equipos de comunicación de red.
+--- slide 67 ---
+Pines de RS-449
+EIA 530 INVESTIGAR
+--- slide 68 ---
+X.21
+-La X.21 es una interfaz estándar diseñada por la ITU-T para resolver muchos de los problemas existentes en las interfaces EIA y, al mismo tiempo, preparar el camino para las comunicaciones completamente digitales.
+-Fue diseñada para redes públicas de datos que operan en forma digital.
+-Este diseño permite que el X.21 no sólo use menos patillas, sino que también se pueda
+usar para las telecomunicaciones digitales donde la información de control se envía de un dispositivo a otro sobre una red en lugar de usar DTE y DCE.
+-Consta  de un conector físico «D» 15 pines.
+-Opera en dos circuitos balanceado (X.26) y no balanceado (x.27).
+-Tiene una velocidad máxima  de 100Kbps  en balanceado y 10Mbps en no balanceado.
+-Segmentos de línea de 1000 mts.
+-Posee una alta inmunidad a los efectos EMI.
+--- slide 69 ---
+Pines X.21
+Cable Cruzado
+
+====================================================================================================
+FILE: TELE U2.pptx
+SLIDES: 59
+--- slide 1 ---
+UNIDAD 2
+MEDIOS DE TRANSMISIÓN Y SUS
+CARACTERÍSTICAS
+--- slide 2 ---
+Transmisión en líneas
+SENTIDOS DE TRANSMISIÓN
+Todos los dispositivos de comunicación utilizan un orden para transmitir. Los sentidos son:
+SIMPLEX  Transmitir datos en una sola dirección.
+HALF DUPLEX Se realiza la transmisión en los dos sentidos, pero solo uno a la vez, también conocida como transmisión alternada.
+FULL DUPLEX Permite transmitir simultáneamente en ambas direcciones.	EJEMPLOS
+--- slide 3 ---
+MODOS DE TRANSMISIÓN
+TRANSMISIÓN EN MODO SERIE Es aquella en que la transmisión se realiza a través de un único canal de enlace. La transmisión es secuencial. RS-232 ("Recomended Standard-232") La sigla COM ("COMmunications")
+TRANSMISIÓN EN MODO PARALELO Es aquella en que los «n» bits que componen cada byte o carácter se envían simultáneamente, por líneas separadas o por diferentes frecuencias sobre la misma línea.
+--- slide 4 ---
+TRANSMISIÓN ASÍNCRONA
+En este procedimiento, cada caracter a ser transmitido es delimitado por un bit denominado de cabecera o de arranque y uno denominado de terminación o parada (start-stop).
+El bit de arranque, tiene dos funciones, de sincronización de reloj del transmisor y del receptor, y el inicio del dato. Tiene un valor lógico de cero.
+El bit de paro, se utiliza para separar un caracter del siguiente. Además este bit tiene una duración de 1.5 0 2 veces el tiempo de un bit de dato. Tiene un valor lógico de uno.
+--- slide 5 ---
+TRANSMISIÓN ASÍNCRONA Cont.
+Es utilizada en transmisiones a una velocidad entre 1200 y 2400 baudios.
+Se emplea en transmisiones SPX, HDX.
+La estructura del formato asíncrono es:
+Características, ventajas, desventajas.
+En caso de errores se pierde siempre una cantidad pequeña de caracteres, pues éstos se sincronizan y se transmiten de uno en uno.
+Bajo rendimiento de transmisión, dada la proporción de bits útiles y de bits de sincronismo, que hay que transmitir por cada carácter.
+Es un procedimiento que permite el uso de equipamiento más económico y de tecnología menos sofisticada.
+Se adecua más fácilmente en aplicaciones, donde el flujo transmitido es más irregular.
+Son especialmente aptos, cuando no se necesitan lograr altas velocidades.
+--- slide 6 ---
+TRANSMISIÓN SÍNCRONA
+Los sistemas síncronos sincronizan sus relojes antes de que comience una transmisión. Ambos extremos del sistema síncrono realizan un ciclo de negociación donde se realiza un intercambio de parámetros y de información. Una vez establecida la conexión, el transmisor envía la señal y el receptor recibe y envía de vuelta un mensaje de lo que se transmitió.
+--- slide 7 ---
+TRANSMISIÓN SÍNCRONA cont.
+Se utiliza para transmisiones a  alta velocidad, y en sentidos HDX y FDX.
+Los bloques a ser transmitidos tienen un tamaño de 128 a 1,024 bytes.
+Cuando se transmiten bloques de 1,024 bytes y se usan no más de 10 bytes de cabecera y terminación, el rendimiento de transmisión supera el 99 %.
+Características:
+Posee un alto rendimiento en la transmisión
+Son aptos para transmisiones de altas velocidades (iguales o mayores a 1,200 baudios de velocidad de modulación)
+El flujo de datos es más regular.
+DESVENTAJAS:
+Los equipamientos son de tecnología más completa y de costos más altos
+Investigar: Transmisión Isócrona
+--- slide 8 ---
+2.1 Medios guiados
+2.1.1. Cable Par Trenzado
+El medio de transmisión más antiguo y todavía el más ampliamente utilizado, es el par trenzado. Este consiste en dos alambres de cobre aislados, en general del 1mm de espesor. Los alambres se entrelazan de forma helicoidal, como en una molécula de ADN.
+La forma trenzada de cable se utiliza para reducir la interferencia eléctrica con respecto a los pares cercanos que se encuentran a su   alrededor. (Dos cables paralelos constituyen una antena simple, en tanto que un para trenzado no.)
+--- slide 9 ---
+Tipos
+-Unshielded twisted pair (UTP) o «par trenzado sin blindaje»: son cables de pares trenzados sin blindar que se utilizan para diferentes tecnologías de redes locales. Son de bajo costo y de fácil uso, pero producen más errores que otros tipos de cable y tienen limitaciones para trabajar a grandes distancias sin regeneración de la señal, su impedancia es de 100 ohmios.
+-Shielded twisted pair (STP) o «par trenzado blindado»: se trata de cables de cobre aislados dentro de una cubierta protectora, con un número específico de trenzas por pie. STP se refiere a la cantidad de aislamiento alrededor de un conjunto de cables y, por lo tanto, a su inmunidad al ruido.
+Se utiliza en redes de ordenadores como Ethernet o Token Ring. Es más caro que la versión sin blindaje y su impedancia es de 150 ohmios.
+Foiled twisted pair (FTP) o «par trenzado con blindaje global»: son cables de pares que poseen una pantalla conductora global en forma trenzada. Mejora la protección frente a interferencias y su impedancia es de 120 ohmios
+.
+Screened fully shielded twisted pair (FSTP): es un tipo especial de cable que utiliza múltiples versiones de protección metálica, estos son blindados y apantallados mezcla entre FTP Y STP.
+AWG 22
+*Nodos por pie?
+Segmentos por categoría
+Capacitancia, resistencia, impedancia, AB, velocidad de transmisión, modulación
+--- slide 10 ---
+CATEGORIAS
+--- slide 11 ---
+Ventajas:?
+Desventajas:?
+En el cable par trenzado de cuatro pares, normalmente solo se utilizan dos pares de conductores, uno para recibir (cables 3 y 6) y otro para transmitir (cables 1 y 2), aunque no se pueden hacer las dos cosas a la vez, teniendo una trasmisión half-dúplex. Si se utilizan los cuatro pares de conductores la transmisión es full-dúplex.
+Cuales y cuantas categorías existen actualmente en el mercado, y de ellas cuales están certificadas,
+--- slide 12 ---
+Normas  EIA / TIA
+--- slide 14 ---
+2.1.2. Cable Coaxial
+El cable coaxial da mayor protección contra interferencias que el par trenzado. En lugar de trenzar cables para limitarla, el cable coaxial consiste en un alambre rodeado de un blindaje de metal más grueso.
+El blindaje del cable coaxial es un cilindro metálico flexible alrededor del alambre interior que forma una barrera contra la radiación electromagnética entrante que causaría interferencia y evita que las señales del alambre interior irradien energía electromagnética que podría afectar a otros alambres. Ya que rodea de manera uniforme el alambre central, el blindaje del cable coaxial es muy efectivo. El cable puede colocarse en paralelo con otros cables o doblarse en las esquinas. El blindaje siempre se queda en su lugar.
+--- slide 15 ---
+El cable coaxial es un medio de transmisión relativamente reciente y muy conocido ya que es el mas usado en los sistemas CATV. Es un medio versátil ya que tiene más ancho de banda (500 Mhz) y es inmune al ruido. En CATV permite cientos de canales, en telefonía alrededor de 10,000 llamadas de voz simultáneamente, y en redes de área local tiende a desaparecer.
+Tiene como característica de transmisión que cuando es análoga, necesita amplificadores, cuando la transmisión es digital necesita repetidores.
+La transmisión del cable coaxial cubre cientos  de metros y transporta decenas de Mbps.
+--- slide 16 ---
+TIPOS DE CABLE COAXIAL
+Fundamentalmente, existen dos categorías de cable coaxial:
+Para transmisión en Banda Ancha
+Impedancia de75 ohms
+Utilizado en transmisión de señales de CATV
+Mayor inmunidad al ruido
+Transmite el 100% de su carga
+Utiliza FDM
+Transmite señales de voz, datos y video simultáneamente y tiempo real
+Para transmisión en Banda Base
+Impedancia de 50 ohms
+Utilizado en LAN´s.
+Poca inmunidad al ruido
+Solo transmite HDX
+Transporta el 40% de su carga
+No existe modulación
+Dentro de ésta categoría, se emplean dos tipos de cable
+«Grueso o Thick» y «Delgado o Thin».
+Todos ellos utilizan conectores del tipo BNC (British National Connector)
+--- slide 18 ---
+La característica principal de la familia RG-58 es el núcleo central de cobre. Tipos:
+RG-58/U: núcleo de cobre sólido.
+RG-58 A/U: núcleo de hilos trenzados.
+RG-59: transmisión en banda ancha (TV).
+RG-6: mayor diámetro que el RG-59 y considerado para frecuencias más altas que este, pero también utilizado para transmisiones de banda ancha.
+RG-62: redes ARCnet.
+--- slide 19 ---
+VENTAJAS: ?
+DESVENTAJAS: ?
+--- slide 20 ---
+2.1.3. Fibra Óptica
+La fibra óptica es un medio de transmisión, empleado habitualmente en redes de datos, consistente en un hilo muy fino de material transparente, vidrio o materiales plásticos, por el que se envían pulsos de luz que representan los datos a transmitir.
+El haz de luz queda completamente confinado y se propaga por el interior de la fibra con un ángulo de reflexión por encima del ángulo límite de reflexión total, en función de la ley de Snell.
+La fuente de luz puede provenir de un diodo láser o un led.
+Las fibras se utilizan ampliamente en telecomunicaciones, ya que permiten enviar gran cantidad de datos a una gran distancia, con velocidades similares a las de radio y superiores a las de cable convencional. Son el medio de transmisión por excelencia, al ser inmune a las interferencias electromagnéticas.
+--- slide 21 ---
+ESPECTRO ELECTROMAGNÉTICO
+--- slide 22 ---
+REFLEXIÓN / REFRACCIÓN
+La refracción de la luz, por su parte, tiene que ver con el cambio de dirección que soporta una onda de luz al pasar de un medio de irradiación a otro con una consistencia óptica diferente.
+El cambio de dirección que sufre un rayo lumínico cuando choca contra la superficie de un objeto recibe el nombre de reflexión de la luz. (LEY DE SNELL)
+--- slide 23 ---
+Tipos
+Multimodo:
+Una fibra multimodo es aquella en la que los haces de luz pueden circular por más de un modo o camino. Esto supone que no llegan todos a la vez. Una fibra multimodo puede tener más de mil modos de propagación de luz. Las fibras multimodo se usan comúnmente en aplicaciones de corta distancia, menores a 2 km, es simple de diseñar y económico.
+El núcleo de una fibra multimodo tiene un índice de refracción superior, pero del mismo orden de magnitud, que el revestimiento.
+-Salto de Índice: en este tipo de fibra, el núcleo tiene un índice de refracción constante en toda la sección cilíndrica, tiene alta dispersión modal.
+-Índice gradual: mientras en este tipo, el índice de refracción no es constante, tiene menor dispersión modal y el núcleo se constituye de distintos materiales.
+Monomodo:
+Una fibra monomodo es una fibra óptica en la que sólo se propaga un modo de luz. Se logra reduciendo el diámetro del núcleo de la fibra hasta un tamaño (8,3 a 10 micrones) que sólo permite un modo de propagación. Su transmisión es paralela al eje de la fibra. A diferencia de las fibras multimodo, las fibras monomodo permiten alcanzar grandes distancias (hasta 400 km máximo, mediante un láser de alta intensidad) y transmitir elevadas tasas de información (decenas de Gbit/s).
+--- slide 25 ---
+Ventajas:?
+Desventajas:?
+--- slide 26 ---
+2.2 Medios no guiados
+2.2.1 Satélite
+La comunicación mediante satélite tiene algunas propiedades que la hacen atractiva en algunas aplicaciones. Este tipo de comunicación puede imaginarse como si un enorme repetidor de microondas estuviese localizado en el cielo.
+Ésta construido por uno o más dispositivos receptor – transmisor, cada uno de los cuales escucha una parte del espectro, amplificando la señal de la entrada, y después la retransmite a otra frecuencia, para evitar los efectos de la interferencia  con las señales de entrada.
+El flujo dirigido hacia abajo puede ser muy amplio  y cubrir una parte significativa de la superficie de la tierra, o bien, puede ser estrecho y cubrir un área de cientos de kilómetros de diámetro.
+--- slide 27 ---
+ANTECEDENTES
+El origen de las comunicaciones por satélites comienza en 1957con el SPUTNIK I.En 1965, se crea la primera Organización Internacional de Satélites: Intelsat.Noviembre 1983: inauguración del servicio de difusión directa de TV a antenas domésticas por United Satellite Communications. DIRECT BROADCAST SATELLITE (DBS) Servicio de radiodifusión por satélite de la señal de vídeo, audio y datos sobre una extensa zona predeterminada, permitiendo la recepción con terminales de pequeño diámetro (menor de un metro de diámetro).El sistema DBS utiliza el espectro de frecuencias de 10.7-11.7 GHz (Banda Ku). 5.1.
+DIRECT TO HOME (DTH) Son sistemas destinados a la distribución de señales audiovisuales y datos directamente al público desde satélites geoestacionarios. Con el inicio de la Tv Digital se da el inicio a los sistemas DTH digitale: Transporte MPEG-2 (Motion Picture Expert Group-2) y el estándar de transmisión DVB-S (Digital Video Broadcasting- Satellite).
+Se ha dado una convergencia entre terminales PC y Tv. DIGITAL SATELLITE RADIO DSR, es un sistema de radio recepción por satélite cuya antena es omnidireccional, es decir, en movimiento se puede capturar las señales del satélite.  Los receptores DSR están provistos de tres bandas, AM/FM y SAT.
+--- slide 28 ---
+Tipos:
+Orbita Baja Terrestre (LEO)
+Se encuentran a una altitud de 0 a 2000 km de altitud, su uso ya nos es muy frecuente. usos
+Orbita Media Terrestre (MEO)
+Se encuentran de 2000 a 35786 Km de altitud.
+Su principal uso es para sistemas de posicionamiento geográfico (GPS, GLONASS, Galileo), pero la red de satélites O3b ha anunciado su uso para acceso a Internet (a partir de 2013). usos
+LEO
+MEO
+GEO
+Orbita  Alta Terrestre Geocéntrica (GEO)
+Se encuentran por encima de los 35786 km. Desde tierra, el satélite  parece inmóvil en el cielo y, por tanto, es la órbita de mayor interés para los operadores de satélites artificiales de comunicación y de televisión debido a que  se puede apuntar una antena a una dirección fija y mantener un enlace permanente con el satélite, (Su periodo orbital es igual al periodo de rotación  de la Tierra). Debido a que su latitud siempre es igual a 0º, las localizaciones de los satélites sólo varían en su longitud.
+Existen aproximadamente 2.465 satélites artificiales orbitándola. Usos
+Falta una orbita?
+--- slide 29 ---
+Ventajas :
+Los satélites pueden manejar distintos canales para distintas bandas de frecuencias.
+Puede tener Varios Emisores y un Solo Receptor (Multipunto-Punto)
+Pude tener un solo Emisor y varios Receptores (Punto-Multipunto).
+El espaciamiento entre dos satélites de comunicación es de 2,880 Km, equivalente a un ángulo de 4° visto desde la tierra.
+--- slide 30 ---
+2.2.2. Estaciones Terrenas y Antenas
+Son estructuras montadas  con una o mas antenas,
+Para establecer enlaces entre ellas mismas a grandes distancias o servir de enlace terrestre con los satélites.
+Tienen forma de parábola y la particularidad de que las señales que inciden sobre su superficie se reflejan e inciden sobre el foco de la parábola, donde se encuentra el elemento receptor.
+Es importante que la antena esté correctamente orientada hacia el satélite, de forma que las señales lleguen paralelas al eje de la antena.
+La ganancia de la señal debe ser la máxima, para ello se  debe de fijar correctamente el punto de vista entre los elementos de enlace.
+Solo pueden establecer enlaces Punto-Punto en el caso de que los elementos sean dos estaciones terrenas.
+Su distancia máxima promedio es de 70 Km, para garantizar una comunicación optima.
+TIPOS DE ANTENAS, FUNCIONAMIENTO, APLICACIONES PARA TELEFONIA Y WIFI EXPOSICION
+--- slide 31 ---
+Tipos:
+Foco Primario
+La superficie es un paraboloide de revolución. El Foco está centrado en el paraboloide. Tiene un rendimiento del 60%,  y tamaño aprox. de 1,5 m de diámetro.
+Offset
+Tiene un tamaño más reducido, y  muy buen rendimiento. La forma parabólica de la superficie reflectante hace que las señales, al reflejarse, se concentren en un punto situado por debajo del foco de parábola. se suelen utilizar en instalaciones individuales de recepción de señales de TV y datos vía satélite.
+CasseGrain
+Se caracteriza por llevar un segundo reflector cerca de su foco, el cual refleja la onda radiada desde el dispositivo radiante hacia el reflector en las antenas transmisoras, o refleja la onda recibida desde el reflector hacia el dispositivo detector en las antenas receptoras..
+--- slide 32 ---
+2.2.3 Infrarrojo
+Los controles remotos inalámbricos que usan los aparatos televisores y de estéreo se comunican mediante transmisión infrarroja.
+El infrarrojo  se limita a un área pequeña (por ejemplo una habitación), y generalmente requiere apuntar el transmisor al receptor. El hardware del infrarrojo es económico en comparación de otros mecanismos y no requiere de una antena.
+Las redes pueden usar la  tecnología infrarroja para la comunicación de datos. Por ejemplo, es posible equipar una habitación grande con una conexión infrarroja que permita acceso de red  a todas las computadoras de la habitación. Las computadoras pueden permanecer en contacto con la red aún si cambian de lugar en la habitación. Estas redes son muy convenientes para las pequeñas computadoras portátiles, ya que el infrarrojo ofrece las ventajas de la comunicación inalámbrica sin necesitar antenas, por lo tanto, puede interconstruirse todo el hardware de comunicación en una computadora portátil para que funcione con infrarrojo.				**
+--- slide 33 ---
+Modos
+Punto a Punto:
+Los patrones de radiación del emisor y del receptor deben de estar lo más cerca posible y que su alineación sea correcta. Como resultado, el modo punto-a-punto requiere una línea-de-visión entre las dos estaciones a comunicarse.
+Casi Difuso
+El tipo de emisión es radial; esto es, la emisión se produce en todas direcciones, al contrario que en el modo punto a punto. Para conseguir esto, lo que se hace es transmitir hacia distintas superficies reflectantes, las cuales redirigirán el haz de luz hacia la/s estación/es receptora/s.
+En la reflexión pasiva, la superficie reflectante simplemente refleja la señal, debido a las cualidades reflexivas del material.
+En la reflexión activa, por el contrario, el medio reflectante no sólo refleja la señal, sino que además la amplifica. En este caso, el medio reflectante se conoce como satélite. Destacar que, mientras la reflexión pasiva es más flexible y barata, requiere de una mayor potencia de emisión por parte de las estaciones, debido al hecho de no contar con etapa repetidora.
+--- slide 34 ---
+Modo Difuso
+Debe ser capaz de abarcar, mediante múltiples reflexiones, todo el recinto en el cual se encuentran las estaciones. Obviamente, esto requiere una potencia de emisión mayor que los dos modos anteriores, puesto que el número de rebotes incide directamente en el camino recorrido por la señal y las pérdidas aumentan.
+Punto a Punto
+Casi Difuso
+Difuso
+**
+--- slide 35 ---
+2.3  PERTURBACIONES
+2.3.1. RUIDO
+Considerando que el ruido puede provocar errores en la comunicación de datos, se puede definir al ruido como "señales eléctricas indeseables que se introducen el equipo o las perturbaciones naturales y degradan el rendimiento de una línea de comunicaciones".
+Los ruidos son importantes en la comunicaciones de datos porque ellos son causa de errores de transmisión.
+Ninguna señal eléctrica se produce sin ruido, pero el factor verdaderamente importante es mantener la relación señal/ruido (S/N) lo más alta posible, es decir, que la señal se mantenga siempre por encima de los ruidos que la acompañan.
+Si no se consigue esto y el ruido es lo suficientemente alto se pueden corromper los bits transmitidos, haciendo que los unos binarios puedan parecer ceros, o al contrario, destruyendo con ello el mensaje original.
+--- slide 36 ---
+Ruido aleatorio, blanco o gaussiano.
+Es debido a la agitación térmica de los electrones en la línea de transmisión, o a la inducción de líneas eléctricas adyacentes. Se considera inevitable, pero por lo general no es un problema a menos que su nivel sea muy elevado.
+Ejemplos de este tipo de ruido los tenemos en el ceceo de fondo o estática conocido en radios y teléfonos.
+Este ruido se extiende al azar sobre el espectro de frecuencias.
+Ruido de impulso
+Es el principal causante de errores en la comunicación de datos. Es identificado como un "click" durante las comunicaciones de voz. Este ruido provoca un error de ráfaga en donde dependiendo de la tasa de transferencia de información y la duración del impulso puede cambiar desde 1 o 2 bits, hasta decenas o centenas de estos.
+Las principales fuentes de estos ruidos son cambios de voltajes en líneas adyacentes, falsos contactos y arcos eléctricos en los interruptores o relevadores en las oficinas telefónicas antiguas.
+Es la causa principal de los errores en la transmisión y se corrige con un buen aislamiento y el uso de equipo no defectuoso
+--- slide 37 ---
+Ruido de intermodulación: Se produce cuando las señales de dos líneas independientes se intermodulan y forman un producto que cae dentro de una banda de frecuencias que difiere de ambas entradas, pero que puede caer dentro de una banda de una tercera señal. Un modem mal ajustado puede transmitir un tono de frecuencia intenso cuando no está transmitiendo datos, produciendo así este tipo de ruido.
+Ruido de amplitud: Este ruido comprende un cambio repentino en el nivel de potencia, y es causado por amplificadores defectuosos, contactos sucios con resistencias variables, cargas agregadas repentinas porque se conmuten nuevos circuitos durante el día y por labores de mantenimiento.
+El ruido de amplitud no afecta las técnicas de modulación de frecuencia debido a que el equipo transmisor y receptor interpretan la información de frecuencia e ignoran la información de amplitud.
+--- slide 38 ---
+2.3.2. Distorsión
+Junto con el ruido, la distorsión es otra fuente de errores en la transmisión de datos. Consiste en la alteración de la información transmitida debida a factores naturales del medio de transmisión usado.
+En un cable real, hecho con conductores imperfectos, las ondas sinusoidales de frecuencias diferentes viajan a velocidades ligeramente distintas, fenómeno que ocasiona un efecto llamado distorsión por retardo.
+Para ilustrarlo, supongamos que enviamos en pulso estrecho por una línea de transmisión
+Dicho pulso puede representarse como una suma de componentes sinusoidales  de distintas frecuencias, dichos componentes viajarán con velocidades algo diferentes y, por tanto, alcanzarán el otro extremo de la línea de transmisión en instantes diferentes; esto significa que las amplitudes máximas de los componentes no llegarán al mismo instante, por lo que el pulso que se reciba puede ser más largo o más ancho que el que ha transmitido. En televisión, esta distorsión por retardo puede ocasionar una pérdida de nitidez de las imágenes.
+.
+--- slide 39 ---
+TIPOS DE DISTORSIONES
+Por intermodulación: Ocurre cuando por lo menos dos señales de entrada (frecuencias) interactúan para formar una nueva señal de salida, con características no armónicas. Usualmente la distorsión por intermodulación es más desagradable de escuchar que la distorsión armónica.
+Por retardo: Debido a que la velocidad de propagación de la señal es diferente de acuerdo al medio de transmisión y a la frecuencia, las diversas componentes de frecuencia de una señal llegan al receptor en diferentes tiempos.
+Por atenuación: La atenuación de la señal aumenta con la frecuencia y como una señal está compuesta de una gama de frecuencias, se produce la distorsión de la señal
+--- slide 40 ---
+En cierta medida las variaciones de velocidad de propagación pueden compensarse utilizando unos circuitos denominados ecualizadores. Sin embargo, dado que la atenuación aumenta con la frecuencia, el ancho de banda que se puede transmitir tiene en la práctica un límite. El ancho de banda a transmitir se aumenta acortando la distancia entre repetidores.
+Los ecualizadores simplemente retardan más, aquellas frecuencias que lo fueron menos y viceversa, de manera que haya una demora constante a través del ancho de banda del canal de voz.			**
+--- slide 41 ---
+2.3.3 Atenuación
+En telecomunicación, se denomina atenuación de una señal, sea esta acústica, eléctrica u óptica, a la pérdida de potencia sufrida por la misma al transitar por cualquier medio de transmisión.
+Así, si introducimos una señal eléctrica con una potencia P1 en un circuito pasivo, como puede ser un cable, esta sufrirá una atenuación y al final de dicho circuito obtendremos una potencia P2. La atenuación (α) será igual a la diferencia entre ambas potencias.
+--- slide 42 ---
+2.4 METODOS DE DETECCION DE ERRORES
+Error es una perturbación o alteración que origina que un mensaje recibido, no sea réplica idéntica del mensaje transmitido.
+Los errores serán consecuencia del ruido y la distorsión?.
+La detección y corrección de errores es un proceso que sucede durante la transmisión de archivos, ya que en una sesión puede ocurrir dos eventos:
+El dispositivo receptor puede detectar un error y solicitar su retransmisión.
+Puede utilizar técnicas variadas para la reconstrucción de la información 	de modo que no sea necesaria la retransmisión.
+--- slide 43 ---
+Metodologías de control de errores
+Ignorar errores.
+Verificación por bucle o eco.
+Detección de errores por retransmisión.
+Verificación de paridad vertical o simple.
+Verificación de paridad entrelazada.
+Verificación de paridad longitudinal.
+Verificación por división polinómica.
+--- slide 44 ---
+METODOS DE DETECCION DE ERRORES
+2.4.1. Verificación de  la Redundancia Vertical (VRC)
+Es un método simple, aplicable a nivel byte. Es evidente que el método no asegura que no hayan ocurrido errores, pero VRC disminuye la probabilidad de que el dato final sea erróneo.
+El  máximo valor binario representable es 7F (hex.) = 127 (decimal).
+Sí definimos un carácter igual por byte, podemos disponer de un bit para  control. Definiremos la “paridad” de un carácter de dos formas:
+Paridad  “Par”, cuando el número total de bits en “1” en byte es par.
+Paridad “Impar”, cuando el número total de bits en “1” es impar.
+Por lo tanto no incluye a los datos en estado cero para determinar la paridad.
+Este método corrige errores con una tasa de eficiencia del 50%.
+Procedimiento:
+--- slide 45 ---
+2.4.2 Verificación de la Redundancia Longitudinal (LRC)
+Si en lugar de considerar 8 bits como dato a transmitir en le momento de calcular la paridad, consideramos un conjunto de caracteres (bloque) con sus bits de VCR y sobre eso calculamos la paridad, estamos usando LRC
+Tomando el i – ésimo bit de cada byte y calculando a partir de ellos el bit de paridad resultante (según el criterio definido) obtendremos el i – ésimo bit del “BCC”, para i variando entre 1 y 8. cuando se usa LRC, se agrega un carácter al final del mensaje que contiene todos los bits de paridad calculados como se dijo anteriormente. Este byte adicional, se llama BCC (Block Check Character).
+--- slide 46 ---
+2.4.3  Verificación de Redundancia Cíclica (CRC)
+El método de verificación de la redundancia cíclica (CRC: Cyclic Redundancy Check) es otra técnica muy utilizada para la detección de errores. Trabaja a nivel mensaje, agregando varios caracteres de control al final, siendo lo más común 2 ó 4 bytes de control.
+Éste método permite la verificación de un error en todos los bits del mensaje, mediante un algoritmo matemático.
+--- slide 47 ---
+Verificación de Redundancia Cíclica
+SECUENCIA:
+Mensaje a transmitir: X³ + 1	     1001
+Polinomio generador: X³ + X¹ + 1		1011
+A partir del polinomio generador se obtiene el grado
+X³ + X¹ + 1	1011		grado 3
+Se añade al mensaje de acuerdo al grado del polinomio generador, tantos ceros como grado tenga el polinomio:
+Mensaje	1001000
+Dividir el mensaje generado entre el polinomio generador.
+Se añade al mensaje el residuo, el cual es el que se enviará.
+Al llegar al receptor se separan los bits de control del mensaje y nuevamente se calcula el crc.
+Si el residuo del transmisor es igual al del receptor, entonces la transmisión fue correcta, de lo contrario existe un error.
+--- slide 48 ---
+De acuerdo con las reglas algebraicas, la aritmética del polinomio se realiza con XOR o complemento a dos.
+Ejemplo:
+1. Mensaje a Transmitir: x3+x  1010
+2. Asignamos el Polinomio Generador: x3+x2+x0    1101
+3.Obtenemos el Grado del Polinomio: 3
+4.Añadimos al mensaje tantos O´s como grado tenga el Polinomio: 1010000
+5.Efectuamos la división:
+--- slide 49 ---
+Una vez obtenido el residuo se añade este ultimo al mensaje a enviar:	10100001
+Al llegar al receptor separa los bits de control y recalcula.
+Compara los residuos previamente obtenidos
+si son iguales, la transmisión es correcta.
+Sí son diferentes, se rechaza el dato y se pide una retransmisión.
+OR EX	001  Tx
+001  Rx
+000  ok
+Existen varios polinomios generadores.
+--- slide 50 ---
+2.5 Métodos de corrección de errores
+En la mayoría de los sistemas tele informáticos la corrección de los errores es un hecho casi imprescindible.
+Existen dos estrategias para la corrección de errores:
+Corrección hacia atrás
+Corrección de errores mediante técnicas especiales
+CORRECCIÓN HACIA ATRÁS  este método consiste en el uso de sistemas detectores de errores, en los cuales el equipo receptor que ha detectado el error, solicita una retransmisión al equipo transmisor.
+CORRECCION MEDIANTE TÉCNICAS ESPECIALES  este método es la manera más sencilla y menos costosa para reducir los errores y consiste en aplicar las siguientes técnicas.
+--- slide 51 ---
+Método de corrección automáticaaRq
+Cuando se hace uso de este método pare y espere, lo que ocurre es precisamente eso, las tramas se van intercambiando una a una.
+Cuando el receptor recibe una trama procede a validarla, si resulta que no contiene errores envía una señal de confirmación hacia el emisor,
+Esta señal se denomina ACK (acrónimo del término ingles acknowledge: confirmación).
+Por el contrario, si hay errores se envía hacia el emisor una señal de recepción errónea denominada NACK (por negative acknowledge).
+Mientras espera la recepción de ACK ó de NACK el emisor mantiene el mensaje enviado en un buffer,
+Cuando recibe NACK vuelve a enviar el contenido del buffer,
+Si por el contrario recibe un ACK copia en el buffer la trama ó bloque siguiente y procede a enviarla.
+--- slide 52 ---
+aRq  CONT.
+En muchos casos, y mientras espera la llegada de NACK ó ACK, el emisor arranca un temporizador.
+El temporizador se detendrá al llegar cualquiera de las señales de confirmación, si el temporizador llega a su término sin recibirlas pueden ocurrir dos cosas:
+la primera consiste en abortar el proceso de comunicación dado que no hay respuesta del receptor,
+la segunda en enviar nuevamente la trama sin confirmar y arrancar nuevamente el temporizador.
+Si esta situación se repite varias veces el sistema aborta la comunicación.
+--- slide 53 ---
+2.5.2  VARIANTE RETROCEDA DOS    «GO-BACK TWO»
+Aquí se envía una respuesta de reconocimiento por cada dos mensajes transmitidos; es decir, mientras se está enviando uno, se está reconociendo por la otra vía, esto con el consiguiente ahorro de tiempo. Utiliza modalidad HDX.
+VARIANTE RETROCEDA  «N»
+Previamente se conviene en un número “m” que dará el número de mensajes al cabo de los cuales se va a enviar respuesta ACK ó NACK.
+En caso de error en el mensaje x, se pide que se retransmita la secuencia a partir de x retrocediendo n = m - x.
+La variante se denomina “ventana fija” y también rechazo no selectivo pues se procede a enviar la trama defectuosa y todas las pendientes de confirmación. Es un método usado en protocolos orientados al bit.
+RECHAZO SELECTIVO
+se reenvía solamente la trama defectuosa ,se denomina también
+“ventana deslizante”.
+--- slide 54 ---
+CORRECCIÓN DE ERRORES HACIA ADELANTE
+Se basan en la idea de reconstruir la información deteriorada por los errores, obviamente la reconstrucción tiene lugar en el equipo receptor, para ello deben emplearse en los códigos un gran número de bits lo que disminuye la efectividad del código.
+Por lo tanto debemos hablar de codificación:
+--- slide 55 ---
+2.5.3. CÓDIGO HAMMING
+Éste es un código autocorrector que permite detectar y corregir errores mediante el empleo de bits de paridad con determinadas combinaciones.
+Consiste en calcular una serie de constantes (bits) los cuales se obtienen en función de los bits que conforman un carácter.
+En le se añaden “k” bits de paridad a un carácter  de “n” bits, formando un nuevo carácter de longitud  “n + k” bits.
+Todo bit cuyo número sea potencia de dos, es un bit de paridad y los demás se utilizan para datos.
+Para un carácter ASCII de s7 bits, se añaden 4 bits de paridad.
+Los bits 1, 2, 4, 8, 16, etc.  son de paridad.
+Los bits 3, 5, 6,7,9,10 y 11, etc.   son los bits de datos.
+El código Hamming puede utilizarse en caracteres de cualquier longitud.
+--- slide 56 ---
+Método:
+1.Se calculan las constantes (k1, k2, k3):
+2.Añadir estas constantes entre los bits del mensaje a transmitir:
+b4 b3 b2  k3 b1 k2 k1
+3.El receptor separa las constantes del mensaje y calcula nuevamente las constantes
+K1’        k2’       k3’
+4.Realiza la operación OR EXCLUSIVA con las constantes de emisor y receptor.
+k3     k2     k1
+k’3    k’2     k’1
+5.Compara
+si el resultado es = 0, no existieron errores.
+Sí el resultado diferente 0, existe error, el bit dañado está representado en número binario.
+--- slide 57 ---
+Ejemplo:
+Mensaje : 1     1    0   1
+b4  b3  b2 b1
+k1= b1      b2      b4=   1     0       1=  0
+k2= b1     b3       b4=   1     1       1=  1
+k3= b2     b3       b4=   0     1       1=  0
+2.    b4  b3  b2  k3  b1  k2  k1
+1    1    0    0     1    1    0     -Tx
+1    1     0    0     0    1    0  –Rx (Mensaje con Error)
+k1´= 0     0     1=1
+k2´= 0     1     1=0
+K3´=0     1      1=0
+0 1 0
+0 0 1
+0 1 1--- Diferente de 0
+El bit dañado esta en la posición 3 (O11 EN BINARIO)
+1    1     0    0     0    1    0
+--- slide 58 ---
+Distancia Hamming
+Es una mezcla del código Hamming y el método VRC
+Mensaje Original; 1010101          Bits de Info: 7,6,5,3
+Mensaje Alterado: 1110101         Bits de paridad: 1,2,4
+6    5   4    3   2   1               Posiciones
+1     1   0    1   0  1
+Un codificador genera el alfabeto en la que los renglones son 3 (m=No Bits de paridad) , y en la que los unos se alternan de acuerdo al  valor del bit de paridad que representan(4,2,1) y que produce la siguiente tabla :
+M
+7
+6
+5
+4
+3
+2
+1
+1
+1
+1
+1
+1
+0
+0
+0
+2
+1
+1
+0
+0
+1
+1
+0
+3
+1
+0
+1
+0
+1
+0
+1
+--- slide 59 ---
+Luego utilizando el criterio de paridad en 1´s  se compara las combinaciones de las posiciones indicadas en la tabla ,en la cual si hubo alteración la suma de los  valores de las posiciones de los  bits de paridad que  son diferentes a la tabla darán  la posición del bit de información erróneo.
+6    5   4    3   2   1                Posiciones
+1     1   0    1   0  1
+7/6/5/4 No bits impar
+7/6/3/2 No bits impar              Error en bits de paridad 4 y 2 ----  4+2=6
+7/5/3/1 No bits par
+Error en el bit de Información 6
+1110101
+

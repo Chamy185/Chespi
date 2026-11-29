@@ -1,0 +1,22 @@
+{
+  "name": "netlab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NetLab - Laboratorio interactivo de transmisión de datos (Unidad 2)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/test-algoritmos.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
